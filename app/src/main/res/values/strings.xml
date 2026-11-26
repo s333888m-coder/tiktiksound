@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Futuristic Sound</string>
+    <string name="accessibility_service_label">Futuristic Sound Engine (HyperOS Gestures &amp; Catcher)</string>
+    <string name="accessibility_service_description">Plays customizable sci-fi sounds for Redmi Note 13 5G HyperOS gestures (Swipe Back, Recents, Home, Notification Panel, Control Center), keyboard, dialer, clicks, and powers the Live Event Catcher without Developer Mode.</string>
+    <string name="notification_service_label">Futuristic Sound Notifications</string>
+</resources>

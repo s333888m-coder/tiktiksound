@@ -1,0 +1,2 @@
+-keep class com.futuristicsound.app.model.** { *; }
+-keep class com.futuristicsound.app.service.** { *; }
